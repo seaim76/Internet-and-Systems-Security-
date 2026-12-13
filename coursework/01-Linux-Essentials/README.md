@@ -4,8 +4,8 @@ My first practical assignment for Internet and Systems Security.
 
 ## Assignment Files
 
-- Exercise.pdf — Original exercise instructions.
-- Answers.pdf — My completed answers and practical observations.
+- shared-01-linux-basics.pdf and  — Original exercise instructions.
+- shared-02-linux-basics.pdf — My completed answers and practical observations.
 
 ## Topics
 
