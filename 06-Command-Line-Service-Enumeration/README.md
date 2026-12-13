@@ -11,8 +11,8 @@ The practical investigation involved progressing through six levels, using infor
 
 | Document | Description |
 |---|---|
-| `06-service-enumeration-exercise.pdf` | Original Master Sheet 6 — Command-Line Service Enumeration exercise instructions (sanitised copy) |
-| `06-service-enumeration-answers.pdf` | My completed practical investigation and technical findings (sanitised copy) |
+| `06-service-enumeration-exercise.pdf` | Original Master Sheet 6 — Command-Line Service Enumeration exercise instructions |
+| `06-service-enumeration-answers.pdf` | My completed practical investigation and technical findings  |
 
 ## 🛠️ Topics Covered
 
