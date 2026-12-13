@@ -4,7 +4,7 @@
 |---|---|
 | `shared-01-linux-basics.pdf` | Linux Essentials — Exercise Sheet 1 |
 | `shared-02-linux-basics.pdf` | Linux Essentials 2 — Exercise Sheet 2 |
-| `Answers-linux-essentials.pdf | Completed answers and practical observations for both exercise sheets |
+| `Answers-linux-essentials.pdf` | Completed answers and practical observations for both exercise sheets |
 
 ## 🛠️ Topics Covered
 
