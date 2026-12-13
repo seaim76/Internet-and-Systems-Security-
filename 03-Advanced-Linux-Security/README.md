@@ -8,8 +8,8 @@ Through hands-on exercises and security investigations, I explored how Linux pro
 
 | Document | Description |
 |---|---|
-| `03-advanced-linux-exercise.pdf` | Original Master Sheet 3 — Advanced Linux exercise instructions (sanitised copy) |
-| `03-advanced-linux-answers.pdf` | My completed practical investigation, findings and technical explanations (sanitised copy) |
+| `03-advanced-linux-exercise.pdf` | Original Master Sheet 3 — Advanced Linux exercise instructions
+| `03-advanced-linux-answers.pdf` | My completed practical investigation, findings and technical explanations
 
 ## 🛠️ Topics Covered
 
